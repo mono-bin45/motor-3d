@@ -1,5 +1,5 @@
 // 오프라인 캐시: 한 번 접속하면 인터넷 없이도 열림
-const CACHE = 'motor3d-v2';
+const CACHE = 'motor3d-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
